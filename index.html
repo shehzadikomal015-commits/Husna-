@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JavaScript Practice</title>
+</head>
+
+<body>
+
+<h2>Open Console to See Output</h2>
+
+<script>
+
+// ================================
+// 1. Arithmetic Operators
+// ================================
+
+let price1 = 500;
+let price2 = 300;
+
+let totalBill = price1 + price2;
+console.log("Total Bill:", totalBill);
+
+let students = 40;
+let groups = 5;
+console.log("Students per group:", students / groups);
+
+let candies = 10;
+let kids = 3;
+console.log("Remaining candies:", candies % kids);
+
+
+// ================================
+// 2. Assignment Operators
+// ================================
+
+let money = 1000;
+money += 500;
+console.log("Money after adding:", money);
+
+let balance = 2000;
+balance -= 300;
+console.log("Balance after spending:", balance);
+
+
+// ================================
+// 3. Comparison Operators
+// ================================
+
+console.log(5 == "5");
+console.log(5 === "5");
+
+console.log(10 != 5);
+console.log(10 > 5);
+console.log(5 < 10);
+
+
+// ================================
+// 4. Logical Operators
+// ================================
+
+let emailCorrect = true;
+let passwordCorrect = true;
+
+if (emailCorrect && passwordCorrect) {
+console.log("Login Successful");
+}
+
+let cash = false;
+let card = true;
+
+if (cash || card) {
+console.log("Payment Accepted");
+}
+
+
+// ================================
+// 5. Unary Operators
+// ================================
+
+let likes = 10;
+likes++;
+console.log("Likes:", likes);
+
+let stock = 20;
+stock--;
+console.log("Stock left:", stock);
+
+
+// ================================
+// 6. Ternary Operator
+// ================================
+
+let age = 20;
+let result = age >= 18 ? "Adult" : "Minor";
+console.log(result);
+
+
+// ================================
+// 7. if else
+// ================================
+
+let marks = 45;
+
+if (marks >= 50) {
+console.log("Pass");
+}
+else {
+console.log("Fail");
+}
+
+
+// ================================
+// 8. if else if
+// ================================
+
+let examMarks = 85;
+
+if (examMarks >= 80) {
+console.log("Grade A");
+}
+else if (examMarks >= 60) {
+console.log("Grade B");
+}
+else if (examMarks >= 40) {
+console.log("Grade C");
+}
+else {
+console.log("Fail");
+}
+
+
+// ================================
+// 9. switch
+// ================================
+
+let day = 3;
+
+switch(day){
+
+case 1:
+console.log("Monday");
+break;
+
+case 2:
+console.log("Tuesday");
+break;
+
+case 3:
+console.log("Wednesday");
+break;
+
+default:
+console.log("Invalid Day");
+
+}
+
+</script>
+
+</body>
+</html>
